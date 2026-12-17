@@ -19,7 +19,7 @@ The [playground](https://qrdx.dev/playground) designs QR codes and downloads the
 
 ### Build with it
 
-| | |
+| Tool | What it does |
 | --- | --- |
 | [Image API](https://qrdx.dev/docs/developers/image-api) | A URL is the image, with no key: `https://api.qrdx.dev/v1/qr?data=…` |
 | [MCP server](https://qrdx.dev/docs/developers/mcp) | `https://mcp.qrdx.dev/mcp` lets an AI assistant design a code and check that it scans |
